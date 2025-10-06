@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خريطة المملكة التفاعلية</title>
+    <style>
+        /* التنسيق عبر CSS (نفس السابق) */
+        body {
+            margin: 0; padding: 10px; font-family: 'Arial', sans-serif;
+            text-align: center; background: #ffffff; color: #333;
+            overflow: hidden; direction: rtl;
+        }
+        h2 { font-size: 1.2em; margin-bottom: 5px; }
+        p { font-size: 0.9em; margin-top: 0; margin-bottom: 15px; }
+        .map-container {
+            position: relative; display: inline-block; max-width: 100%;
+        }
+        /* تم الحفاظ على كود CSS لـ img, point, info كما هو */
+        .map-container img {
+            width: 100%; height: auto; border: 2px solid #555; border-radius: 8px;
+        }
+        .point {
+            position: absolute; width: 15px; height: 15px;
+            background: #e74c3c; border-radius: 50%; cursor: pointer;
+            transform: translate(-50%, -50%); border: 3px solid #f9f9f9;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); transition: transform 0.1s;
+        }
+        .point:hover { transform: translate(-50%, -50%) scale(1.2); }
+        #info {
+            margin-top: 15px; padding: 8px; font-size: 1.1em;
+            color: #2c3e50; font-weight: bold; background-color: #ecf0f1;
+            border-radius: 5px; display: inline-block; min-width: 250px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>لعبة خريطة المملكة التفاعلية 🗺️</h2>
+    <p>اضغط على أي نقطة لتعرف اسمها</p>
+
+    <div class="map-container">
+        <img src="https://www.brooonzyah.net/wp-content/uploads/2020/10/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%B5%D9%85%D8%A7%D8%A1.gif" alt="خريطة المملكة العربية السعودية الصماء">
+
+        <div class="point" style="top: 40%; left: 20%;" onclick="showInfo('موقع 1 (للتعديل)')"></div>
+        <div class="point" style="top: 50%; left: 10%;" onclick="showInfo('موقع 2 (للتعديل)')"></div>
+        <div class="point" style="top: 55%; left: 22%;" onclick="showInfo('موقع 3 (للتعديل)')"></div>
+        <div class="point" style="top: 45%; left: 45%;" onclick="showInfo('موقع 4 (للتعديل)')"></div>
+        <div class="point" style="top: 70%; left: 30%;" onclick="showInfo('موقع 5 (للتعديل)')"></div>
+        <div class="point" style="top: 60%; left: 40%;" onclick="showInfo('موقع 6 (للتعديل)')"></div>
+        <div class="point" style="top: 30%; left: 80%;" onclick="showInfo('موقع 7 (للتعديل)')"></div>
+        <div class="point" style="top: 65%; left: 55%;" onclick="showInfo('موقع 8 (للتعديل)')"></div>
+        <div class="point" style="top: 50%; left: 35%;" onclick="showInfo('موقع 9 (للتعديل)')"></div>
+        <div class="point" style="top: 20%; left: 70%;" onclick="showInfo('موقع 10 (للتعديل)')"></div>
+    </div>
+
+    <div id="info">اضغط على النقاط 👆</div>
+
+    <script>
+        function showInfo(name) {
+            document.getElementById('info').innerText = "📍 " + name;
+        }
+    </script>
+
+</body>
+</html>
